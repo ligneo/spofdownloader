@@ -1,0 +1,17 @@
+# .git/info/exclude
+logbased
+tests/*
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+downloads/
+.*
+
+
+!.gitignore
+!tests/test_helpers.py
+!tests/test_helpers.py
+
+

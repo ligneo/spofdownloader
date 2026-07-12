@@ -1,0 +1,5 @@
+# Keep yt-dlp current: YouTube cipher/token changes break old releases,
+# typically showing up as HTTP 403 on downloads. `pip install -U yt-dlp`.
+yt-dlp>=2026.7.4
+mutagen>=1.47
+requests>=2.32
